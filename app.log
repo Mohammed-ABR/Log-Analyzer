@@ -1,0 +1,8 @@
+INFO Application started
+INFO User logged in
+WARNING Low memory
+ERROR Null pointer exception
+INFO Task completed
+WARNING Disk almost full
+ERROR Unable to connect to database
+INFO Application stopped
